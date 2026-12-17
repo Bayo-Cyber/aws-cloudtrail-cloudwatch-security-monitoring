@@ -104,18 +104,21 @@ The log group currently has no metric filters configured. I will create metric f
 
 
 
-## Step 3: Create an SNS Notification Topic
 
-I created an Amazon Simple Notification Service (SNS) topic named `CloudTrailSecurityAlerts`.
+## Step 3: Configure CloudWatch Alarm Notifications
 
-I configured my email address as the notification endpoint to receive alerts when the CloudWatch alarm detects failed AWS Console login attempts.
+I configured Amazon CloudWatch to send email notifications when the failed console login alarm enters the `In alarm` state.
+
+I created an Amazon SNS topic named `CloudTrailSecurityAlerts` to manage security alert notifications.
+
+An email endpoint was added to receive notifications when the alarm threshold is exceeded.
 
 ### Screenshot
 
-![Create SNS Topic](screenshots/08-create-sns-topic.png)
+![Configure SNS Notifications](screenshots/08-configure-sns-notifications.png)
 
 ### Security Purpose
 
-- Receive email notifications about failed login attempts.
-- Improve security monitoring.
-- Support timely incident response.
+- Receive email notifications about failed AWS Console login attempts.
+- Improve visibility of suspicious login activity.
+- Support timely security monitoring and incident response.
