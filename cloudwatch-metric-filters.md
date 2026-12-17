@@ -64,3 +64,17 @@ In Progress
 This project helped me understand how AWS CloudTrail records account activities and how Amazon CloudWatch can be used to monitor security events.
 
 I also gained practical experience configuring log integration, metric filters, and security monitoring within AWS.
+
+
+### Step 1: Configure CloudTrail to Send Logs to CloudWatch
+
+I enabled CloudWatch Logs within my AWS CloudTrail trail configuration.
+
+I configured a CloudWatch Logs log group and an IAM role to allow CloudTrail to deliver its log events to CloudWatch.
+
+This integration provides a central location to monitor and analyse AWS account activities.
+
+#### Screenshot Evidence
+
+![CloudTrail CloudWatch Logs Configuration](screenshots/02-cloudtrail-cloudwatch-logs-configuration.png)
+
