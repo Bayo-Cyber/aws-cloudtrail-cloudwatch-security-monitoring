@@ -76,5 +76,5 @@ This integration provides a central location to monitor and analyse AWS account 
 
 #### Screenshot Evidence
 
-![CloudTrail CloudWatch Logs Configuration](screenshots/02-cloudtrail-cloudwatch-logs-configuration.png)
+![CloudTrail CloudWatch Logs Configuration](screenshots/01-cloudtrail-cloudwatch-logs-configuration.png)
 
