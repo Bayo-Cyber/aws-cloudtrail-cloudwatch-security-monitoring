@@ -1,0 +1,66 @@
+# AWS CloudTrail and CloudWatch Security Monitoring Project
+
+## Introduction
+
+This project focuses on configuring AWS CloudTrail and Amazon CloudWatch to monitor security-related activities within an AWS environment.
+
+AWS CloudTrail records account activity and API calls, providing visibility into actions performed by users, roles, and AWS services. Amazon CloudWatch is used to monitor these activities by creating metric filters and alarms that help identify potentially suspicious behaviour.
+
+The main goal of this project is to build a basic cloud security monitoring solution that can detect important security events and improve visibility into an AWS environment.
+
+## Project Objectives
+
+- Configure AWS CloudTrail to record AWS account activities.
+- Integrate CloudTrail with Amazon CloudWatch Logs.
+- Create CloudWatch metric filters to identify security-related events.
+- Configure CloudWatch alarms for suspicious activities.
+- Monitor security events within the AWS environment.
+- Apply cloud security monitoring best practices.
+
+## Tools and Services Used
+
+- AWS CloudTrail
+- Amazon CloudWatch
+- Amazon S3
+- AWS Identity and Access Management (IAM)
+- AWS Management Console
+
+## Project Phases
+
+### Phase 1: AWS CloudTrail Configuration
+
+Configure CloudTrail to record AWS account activities and API events.
+
+### Phase 2: CloudTrail Integration with CloudWatch
+
+Configure CloudTrail to send log events to a CloudWatch Logs log group for monitoring and analysis.
+
+### Phase 3: CloudWatch Metric Filters
+
+Create metric filters to detect specific security-related events within CloudTrail logs.
+
+### Phase 4: CloudWatch Alarms
+
+Configure CloudWatch alarms to monitor metric filter results and identify potentially suspicious activities.
+
+### Phase 5: Testing and Validation
+
+Generate test security events and verify that CloudWatch metric filters and alarms work as expected.
+
+## Security Benefits
+
+- Improved visibility into AWS account activities.
+- Detection of potentially suspicious API calls.
+- Monitoring of security-related events.
+- Improved incident detection and response.
+- Better understanding of AWS cloud security monitoring.
+
+## Project Status
+
+In Progress
+
+## Lessons Learned
+
+This project helped me understand how AWS CloudTrail records account activities and how Amazon CloudWatch can be used to monitor security events.
+
+I also gained practical experience configuring log integration, metric filters, and security monitoring within AWS.
