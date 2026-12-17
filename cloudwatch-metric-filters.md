@@ -85,7 +85,7 @@ I accessed the CloudWatch Log Groups section and located the log group connected
 
 This log group stores AWS account activity logs, which will be used to create metric filters for security monitoring.
 
-**Log Group Name:** `aws-cloudtrail-logs-888048201900-07f99da0`
+**Log Group Name:** `aws-cloudtrail-logs-888xxxxxxxxxxx`
 
 ### Screenshot
 
