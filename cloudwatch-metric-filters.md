@@ -101,3 +101,22 @@ The log group currently has no metric filters configured. I will create metric f
 ### Screenshot
 
 ![CloudTrail Log Group Details](screenshots/02-cloudtrail-log-group-details.png)
+
+
+## Step 5: Configure CloudWatch Alarm Notifications
+
+I configured Amazon CloudWatch to send email notifications when the failed console login alarm enters the `In alarm` state.
+
+I created an Amazon SNS topic named `CloudTrailSecurityAlerts` to manage security alert notifications.
+
+An email endpoint was added to receive notifications when the alarm threshold is exceeded.
+
+### Screenshot
+
+![Configure SNS Notifications](screenshots/08-configure-sns-notifications.png)
+
+### Security Purpose
+
+- Receive email notifications about failed AWS Console login attempts.
+- Improve visibility of suspicious login activity.
+- Support timely security monitoring and incident response.
