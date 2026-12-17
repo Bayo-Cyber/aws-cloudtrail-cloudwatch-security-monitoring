@@ -90,3 +90,14 @@ This log group stores AWS account activity logs, which will be used to create me
 ### Screenshot
 
 ![CloudTrail Log Group](screenshots/01-cloudtrail-log-group.png)
+
+
+## Step 2: Review CloudTrail Log Group Details
+
+I opened the CloudTrail log group in Amazon CloudWatch and reviewed its configuration.
+
+The log group currently has no metric filters configured. I will create metric filters to monitor security-related events, including failed AWS Console login attempts.
+
+### Screenshot
+
+![CloudTrail Log Group Details](screenshots/02-cloudtrail-log-group-details.png)
