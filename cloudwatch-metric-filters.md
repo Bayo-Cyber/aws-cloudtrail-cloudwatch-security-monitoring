@@ -9,7 +9,7 @@ AWS CloudTrail records account activity and API calls, providing visibility into
 The main goal of this project is to build a basic cloud security monitoring solution that can detect important security events and improve visibility into an AWS environment.
 
 ## Project Objectives
-
+- Configure AWS CloudTrail.
 - Integrate CloudTrail with Amazon CloudWatch Logs.
 - Create CloudWatch metric filters to identify security-related events.
 - Configure CloudWatch alarms for suspicious activities.
