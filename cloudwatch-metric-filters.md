@@ -10,7 +10,6 @@ The main goal of this project is to build a basic cloud security monitoring solu
 
 ## Project Objectives
 
-- Configure AWS CloudTrail to record AWS account activities.
 - Integrate CloudTrail with Amazon CloudWatch Logs.
 - Create CloudWatch metric filters to identify security-related events.
 - Configure CloudWatch alarms for suspicious activities.
