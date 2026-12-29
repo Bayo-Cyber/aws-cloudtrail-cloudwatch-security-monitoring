@@ -110,7 +110,7 @@ This metric filter is designed to detect failed AWS Console login attempts by fi
 
 **Metric Filter Name:** `FailedConsoleLoginFilter`
 
-**Log Group:** `aws-cloudtrail-logs-888048201900-07f99da0`
+**Log Group:** `aws-cloudtrail-logs-88xxxxxxxxx`
 
 **AWS Region:** US East (N. Virginia) – `us-east-1`
 
