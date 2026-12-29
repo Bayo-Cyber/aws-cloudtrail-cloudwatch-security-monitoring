@@ -171,7 +171,7 @@ After testing, the alarm entered the `ALARM` state.
 
 **Screenshot:**
 
-![CloudWatch Overview Alarm](screenshots/08a-cloudwatch-overview-alarm.png)
+![CloudWatch Overview Alarm](screenshots/08a-cloudwatch-overview-alarm-triggered.png)
 
 **Security Purpose:**
 - Detect suspicious login activity.
