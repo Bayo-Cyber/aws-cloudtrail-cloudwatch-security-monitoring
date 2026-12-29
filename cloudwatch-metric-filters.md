@@ -154,3 +154,102 @@ An email endpoint was added to receive notifications when the alarm threshold is
 - Receive email notifications about failed AWS Console login attempts.
 - Improve visibility of suspicious login activity.
 - Support timely security monitoring and incident response.
+
+## Phase 5: CloudWatch Alarm Testing and SNS Email Notifications
+
+### Objective
+
+The objective of this phase was to test the CloudWatch alarm configured to monitor failed AWS Console login attempts and verify that email notifications were successfully delivered through Amazon SNS.
+
+### Step 1: Test the CloudWatch Alarm
+
+I tested the `FailedConsoleLoginAlarm` by generating failed AWS Console login attempts.
+
+The alarm was configured to trigger when the `FailedConsoleLoginCount` metric reached or exceeded 3 failed login attempts within a 5-minute period.
+
+After testing, the alarm entered the `ALARM` state.
+
+**Screenshot:**
+
+![CloudWatch Overview Alarm](screenshots/09-cloudwatch-overview-alarm.png)
+
+**Security Purpose:**
+- Detect suspicious login activity.
+- Monitor failed AWS Console login attempts.
+- Identify potential unauthorised access attempts.
+
+### Step 2: Verify the Alarm State
+
+I accessed the Amazon CloudWatch Alarms dashboard to verify the status of the `FailedConsoleLoginAlarm`.
+
+The alarm appeared in the `In alarm` state, confirming that the configured threshold had been breached.
+
+**Screenshot:**
+
+![CloudWatch Alarm List](screenshots/10-cloudwatch-alarm-list.png)
+
+**Security Purpose:**
+- Confirm that the alarm is working as expected.
+- Monitor security events through CloudWatch.
+- Support security monitoring and incident response.
+
+### Step 3: Verify the SNS Email Notification
+
+I checked my email inbox and received an alert from AWS Notifications.
+
+The email confirmed that the `FailedConsoleLoginAlarm` had entered the `ALARM` state because the failed login metric reached the configured threshold.
+
+**Screenshot:**
+
+![SNS Email Notification](screenshots/11-sns-email-notification.png)
+
+**Security Purpose:**
+- Receive email alerts about suspicious login activity.
+- Improve security awareness.
+- Enable timely investigation of potential security incidents.
+
+### Step 4: Review CloudWatch Alarm Configuration
+
+I reviewed the details of the `FailedConsoleLoginAlarm` in CloudWatch.
+
+The alarm configuration showed the following:
+
+- **Alarm Name:** `FailedConsoleLoginAlarm`
+- **Metric Name:** `FailedConsoleLoginCount`
+- **Namespace:** `CloudTrailSecurityMetrics`
+- **Threshold:** 3 failed login attempts
+- **Evaluation Period:** 5 minutes
+- **Statistic:** Sum
+- **Alarm State:** In alarm
+- **Actions:** Enabled
+
+**Screenshot:**
+
+![CloudWatch Alarm Details](screenshots/12-cloudwatch-alarm-details.png)
+
+**Security Purpose:**
+- Verify the alarm threshold and evaluation period.
+- Ensure the alarm is configured correctly.
+- Confirm that alarm actions are enabled.
+
+### Lessons Learned
+
+During this phase, I learned how to test CloudWatch alarms and verify security notifications through Amazon SNS.
+
+I also gained a better understanding of how CloudTrail, CloudWatch Metric Filters, CloudWatch Alarms, and SNS work together to detect and notify administrators about suspicious AWS Console login activity.
+
+During testing, I observed a timeline fetch error and an Actions muted status error in CloudWatch. These issues require further investigation.
+
+### Outcome
+
+The `FailedConsoleLoginAlarm` successfully detected the configured threshold breach and entered the `ALARM` state.
+
+An email notification was successfully received through Amazon SNS.
+
+This confirmed that the alarm detection and email notification components of the project were functioning as expected.
+
+### Status
+
+- **Completed:** Alarm testing and SNS email notification verification.
+- **Ongoing:** Investigation of the CloudWatch timeline fetch error and Actions muted status error.
+
