@@ -186,7 +186,7 @@ The alarm appeared in the `In alarm` state, confirming that the configured thres
 
 **Screenshot:**
 
-![CloudWatch Alarm List](screenshots/10-cloudwatch-alarm-list.png)
+![CloudWatch Alarm List](screenshots/10-failed-console-login-alarm-list.png)
 
 **Security Purpose:**
 - Confirm that the alarm is working as expected.
