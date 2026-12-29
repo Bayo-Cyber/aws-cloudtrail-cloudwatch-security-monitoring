@@ -201,7 +201,7 @@ The email confirmed that the `FailedConsoleLoginAlarm` had entered the `ALARM` s
 
 **Screenshot:**
 
-![SNS Email Notification](screenshots/11-sns-email-notification.png)
+![SNS Email Notification](screenshots/11-sns-alarm-email-notification.png)
 
 **Security Purpose:**
 - Receive email alerts about suspicious login activity.
