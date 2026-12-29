@@ -225,7 +225,7 @@ The alarm configuration showed the following:
 
 **Screenshot:**
 
-![CloudWatch Alarm Details](12-failed-console-login-alarm-details.png) 
+![CloudWatch Alarm Details](screenshots/12-failed-console-login-alarm-details.png)
  
 **Security Purpose:**
 - Verify the alarm threshold and evaluation period.
